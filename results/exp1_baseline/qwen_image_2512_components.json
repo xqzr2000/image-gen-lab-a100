@@ -1,0 +1,42 @@
+[
+  {
+    "component": "transformer",
+    "class": "QwenImageTransformer2DModel",
+    "params_millions": 20430.4,
+    "weight_gib": 38.055,
+    "dtypes": "torch.bfloat16",
+    "devices": "cpu"
+  },
+  {
+    "component": "text_encoder",
+    "class": "Qwen2_5_VLForConditionalGeneration",
+    "params_millions": 8292.17,
+    "weight_gib": 15.445,
+    "dtypes": "torch.bfloat16",
+    "devices": "cpu"
+  },
+  {
+    "component": "vae",
+    "class": "AutoencoderKLQwenImage",
+    "params_millions": 126.89,
+    "weight_gib": 0.236,
+    "dtypes": "torch.bfloat16",
+    "devices": "cpu"
+  },
+  {
+    "component": "scheduler",
+    "class": "FlowMatchEulerDiscreteScheduler",
+    "params_millions": null,
+    "weight_gib": null,
+    "dtypes": "n/a",
+    "devices": "cpu"
+  },
+  {
+    "component": "tokenizer",
+    "class": "Qwen2Tokenizer",
+    "params_millions": null,
+    "weight_gib": null,
+    "dtypes": "n/a",
+    "devices": "cpu"
+  }
+]

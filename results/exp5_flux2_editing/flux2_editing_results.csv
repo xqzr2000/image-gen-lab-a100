@@ -1,0 +1,7 @@
+task_id,mode,num_ref_images,width,height,num_inference_steps,guidance_scale,seed,latency_s,images_per_min,peak_vram_allocated_gib,peak_vram_reserved_gib,status,error,output_png
+edit1_scene_golden_hour,single_ref_edit,1,1024,1024,4,1.0,44,2.1319,28.14,17.329,18.486,OK,,edit1_scene_golden_hour_s4.png
+edit2_portrait_wardrobe,single_ref_edit,1,1024,1024,4,1.0,44,2.1303,28.17,17.329,18.486,OK,,edit2_portrait_wardrobe_s4.png
+edit3_multiref_compose,multi_ref_edit,2,1024,1024,4,1.0,44,3.362,17.85,17.331,18.486,OK,,edit3_multiref_compose_s4.png
+edit1_step_sweep,single_ref_edit,1,1024,1024,2,1.0,44,1.2558,47.78,17.329,18.486,OK,,edit1_step_sweep_s2.png
+edit1_step_sweep,single_ref_edit,1,1024,1024,4,1.0,44,2.1343,28.11,17.329,18.486,OK,,edit1_step_sweep_s4.png
+edit1_step_sweep,single_ref_edit,1,1024,1024,8,1.0,44,3.8886,15.43,17.329,18.486,OK,,edit1_step_sweep_s8.png

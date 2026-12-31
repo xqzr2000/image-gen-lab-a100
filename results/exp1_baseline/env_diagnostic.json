@@ -1,0 +1,40 @@
+{
+  "hardware": {
+    "utc_stamp": "20261231T182614Z",
+    "in_colab": true,
+    "python_version": "3.13.18",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_runtime_version": "13.0",
+    "host_ram_total_gib": 83.47,
+    "host_ram_available_gib": 80.1,
+    "disk_path": "/content",
+    "disk_total_gib": 235.68,
+    "disk_free_gib": 235.52,
+    "gpu_name": "NVIDIA A100-SXM4-40GB",
+    "gpu_total_vram_gib": 39.49,
+    "gpu_free_vram_gib": 38.93,
+    "compute_capability": "8.0",
+    "native_fp8_tensor_cores": false,
+    "hardware_tier": "A100_40GB"
+  },
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "diffusers": "0.43.0",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "pillow": "13.0.0",
+    "pyyaml": "6.0.5",
+    "pandas": "2.2.3"
+  },
+  "pipelines": {
+    "ZImagePipeline": true,
+    "Flux2KleinPipeline": true,
+    "QwenImagePipeline": true
+  }
+}

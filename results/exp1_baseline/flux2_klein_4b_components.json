@@ -1,0 +1,42 @@
+[
+  {
+    "component": "transformer",
+    "class": "Flux2Transformer2DModel",
+    "params_millions": 3875.54,
+    "weight_gib": 7.219,
+    "dtypes": "torch.bfloat16",
+    "devices": "cuda:0"
+  },
+  {
+    "component": "text_encoder",
+    "class": "Qwen3ForCausalLM",
+    "params_millions": 4022.47,
+    "weight_gib": 7.492,
+    "dtypes": "torch.bfloat16",
+    "devices": "cuda:0"
+  },
+  {
+    "component": "vae",
+    "class": "AutoencoderKLFlux2",
+    "params_millions": 84.05,
+    "weight_gib": 0.157,
+    "dtypes": "torch.bfloat16",
+    "devices": "cuda:0"
+  },
+  {
+    "component": "scheduler",
+    "class": "FlowMatchEulerDiscreteScheduler",
+    "params_millions": null,
+    "weight_gib": null,
+    "dtypes": "n/a",
+    "devices": "cpu"
+  },
+  {
+    "component": "tokenizer",
+    "class": "Qwen2Tokenizer",
+    "params_millions": null,
+    "weight_gib": null,
+    "dtypes": "n/a",
+    "devices": "cpu"
+  }
+]

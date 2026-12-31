@@ -1,0 +1,27 @@
+# Model weights and caches: never commit
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+*.onnx
+hf_cache/
+.cache/
+
+# Raw generated image archives: full-resolution outputs stay off GitHub
+*.zip
+generated_images/
+outputs/
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

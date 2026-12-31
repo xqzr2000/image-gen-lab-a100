@@ -1,0 +1,4 @@
+model,model_id,status,resolution,steps,dtype,offload_mode,load_time_s,n_images,mean_latency_s,median_latency_s,images_per_min,peak_vram_alloc_gib,peak_vram_res_gib,error
+Z-Image-Turbo,Tongyi-MAI/Z-Image-Turbo,SUCCESS,1024x1024,9,bfloat16,none (full CUDA),8.764,7,3.59,3.6,16.7,21.67,24.46,
+FLUX.2-klein-4B,black-forest-labs/FLUX.2-klein-4B,SUCCESS,1024x1024,4,bfloat16,none (full CUDA),52.218,8,1.07,1.07,56.17,17.33,19.58,
+Qwen-Image-2512,Qwen/Qwen-Image-2512,SUCCESS,1024x1024,50,bfloat16,sequential_cpu_offload,159.479,3,1018.78,1016.09,0.06,4.15,5.01,
