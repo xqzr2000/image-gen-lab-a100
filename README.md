@@ -234,4 +234,4 @@ This lab is one step in a wider path. Russell's other learning repos:
 - [Russells_BaseAgent](https://github.com/xqzr2000/Russells_BaseAgent): a ReAct agent core in Python, built to be subclassed into specialized agents.
 - **image-gen-lab-a100** (this repo): the first image generation project, benchmarking open-weight DiT pipelines.
 
-More showcase files for this lab will be added later.
+The full prompt-to-image story of all five runs — which model we tested, every prompt, and what came out — is in [showcase/](showcase/).
