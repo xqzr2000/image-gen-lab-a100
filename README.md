@@ -2,7 +2,7 @@
 
 My first hands-on project with modern image generation: three open-weight diffusion transformer models, five experiments, one NVIDIA A100 40GB in Google Colab.
 
-"I" is Russell. "We" is me and the agents I worked with: I chose the goals, the models and the GPU budget, and the agents ran and logged the experiments.
+"I" is Russell. "We" is me and the Colab agent, powered by Gemini: I chose the goals, the models and the GPU budget, and the agent ran and logged the experiments.
 
 ## How this started
 
@@ -10,7 +10,7 @@ Before this lab, a GAN was the only image generation model I had practised. It w
 
 <img src="assets/gan_cifar10_samples.jpg" width="420" alt="Samples from my CIFAR-10 conditional GAN after 50 epochs, one row per class">
 
-*My GAN after 50 epochs, one row per class.*
+*My GAN after 50 epochs, one row per class. The full notebook is [notebooks/00-gan-cifar10-tutorial.ipynb](notebooks/00-gan-cifar10-tutorial.ipynb), polished with the Colab agent.*
 
 Then I saw the news about Qwen-Image-3.5. I first thought it was Qwen3.5 with an image generation function added. It isn't. It is a different model from the Qwen3.5 I used in my [CMU 11-768 Assignment 3](https://github.com/xqzr2000/cmu-11-768-assignment-3) project.
 
@@ -80,7 +80,8 @@ All three drew the yellow jacket, the red umbrella, the bookstore window and the
 
 - [showcase/](showcase/): the full story, with every prompt and what came out
 - [docs/REPORT.md](docs/REPORT.md): the benchmark report
-- [notebooks/](notebooks/): the executed Colab notebook, with all outputs
+- [notebooks/01-02-03-04-05-notebook-a100.ipynb](notebooks/01-02-03-04-05-notebook-a100.ipynb): the five experiments, executed in Colab with all outputs
+- [notebooks/00-gan-cifar10-tutorial.ipynb](notebooks/00-gan-cifar10-tutorial.ipynb): the GAN I started from, also with its outputs
 - [results/](results/): the raw CSV and JSON records
 - [docs/README-archive-2026-12-31.md](docs/README-archive-2026-12-31.md): the previous README, with full tables, pinned model versions and Colab notes
 
